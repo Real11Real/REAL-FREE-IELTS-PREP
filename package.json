@@ -1,0 +1,17 @@
+{
+  "name": "real-free-ielts-prep",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REAL IELTS — a free, offline-capable IELTS preparation platform (static web app).",
+  "scripts": {
+    "build:vocab": "node tools/build-vocab.js",
+    "validate": "node tests/validate-content.js",
+    "test": "node tests/validate-content.js && node tests/e2e.js",
+    "serve": "python3 -m http.server 8080"
+  },
+  "devDependencies": {
+    "wordlist-english": "^1.2.1",
+    "wordnet-db": "^3.1.14"
+  },
+  "license": "MIT"
+}
